@@ -1,0 +1,66 @@
+@import "../../../../vendor/filament/filament/resources/css/theme.css";
+
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap");
+
+:root {
+    --font-family: Vazirmatn, sans-serif;
+    --primary-color: rgb(167, 42, 20);
+    --active-menu: rgb(67 70 76);
+    --icon-menu: rgb(67 70 76);
+    --icon-active-menu: rgb(228 53 53);
+}
+
+body {
+    font-family: var(--font-family);
+}
+
+.fi-sidebar-nav {
+    background-color: #21262a;
+}
+
+.fi-sidebar-nav .fi-sidebar-group-label span {
+    color: #fff;
+}
+
+.fi-sidebar-nav .fi-sidebar-item {
+    color: #fff;
+}
+li[data-group-label*="مدیریت منوها"] {
+    display: none;
+}
+
+.fi-sidebar-group-label {
+    color: #fff;
+}
+.fi-sidebar-item-label {
+    color: #d8d8d8;
+}
+.fi-sidebar-group-icon {
+    color: var(--icon-menu);
+}
+
+.fi-sidebar-item.fi-active .fi-sidebar-item-label {
+    color: var(--active-menu);
+}
+.fi-sidebar-group.fi-active .fi-sidebar-group-icon {
+    color: var(--icon-active-menu);
+}
+
+.fi-ac-btn-action {
+    background-color: var(--primary-color);
+}
+
+div[wire\:id="8GtRZcpZ89GauiqJkHOF"] {
+    direction: ltr !important;
+}
+
+.fi-btn-color-primary {
+    background-color: var(--primary-color);
+}
+
+.fi-color-success {
+    color: rgb(16, 202, 25);
+}
+.fi-color-danger {
+    color: red;
+}
